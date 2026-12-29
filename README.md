@@ -33,7 +33,7 @@ python bionic_rpc.py        # запуск из консоли (для тест�
 
 1. `Win+R` → `shell:startup`
 2. Создать ярлык:
-   -目标: `C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\pythonw.exe`
+   - Объект: `C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\pythonw.exe`
    - аргумент: `"D:\AI\Projects\RPC\bionic_rpc.py"`
 
 Или одной командой в PowerShell:
