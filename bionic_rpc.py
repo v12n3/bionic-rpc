@@ -20,6 +20,12 @@ import ctypes
 import sys
 import time
 
+# UTF-8 вывод логов в консоль Windows (иначе кириллица превращается в кракозябры)
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import psutil
 from pypresence import Presence
 
@@ -46,7 +52,7 @@ WINDOW_MATCHES = ("bionic",)
 DETAILS = "Vibe coding in Bionic"   # крупная строка под именем
 STATE = "AI-assisted development"   # вторая строка
 BUTTON_LABEL = "GitHub"             # кнопка под присутствием (None — без кнопки)
-BUTTON_URL = "https://github.com"
+BUTTON_URL = "https://github.com/v12n3"
 
 # ----------------------------------------------------------------------
 
