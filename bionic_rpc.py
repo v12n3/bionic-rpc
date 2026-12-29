@@ -54,6 +54,14 @@ STATE = "AI-assisted development"   # вторая строка
 BUTTON_LABEL = "GitHub"             # кнопка под присутствием (None — без кнопки)
 BUTTON_URL = "https://github.com/v12n3"
 
+# Картинка presence (большая, слева). Discord берёт её из large_image,
+# а не из иконки приложения на Developer Portal.
+# Можно:
+#   - URL картинки (https://...) — Discord тянет её напрямую
+#   - ключ арт-ассета из Developer Portal → Rich Presence → Art Assets
+LARGE_IMAGE = "https://raw.githubusercontent.com/v12n3/bionic-rpc/main/assets/bionic.jpg"
+SMALL_IMAGE = ""  # маленькая картинка справа внизу (URL или ключ ассета)
+
 # ----------------------------------------------------------------------
 
 
@@ -128,6 +136,8 @@ def main() -> None:
                     details=DETAILS,
                     state=STATE,
                     start=started_at,
+                    large_image=LARGE_IMAGE or None,
+                    small_image=SMALL_IMAGE or None,
                     buttons=[{"label": BUTTON_LABEL, "url": BUTTON_URL}]
                     if BUTTON_URL else [],
                 )
@@ -147,6 +157,8 @@ def main() -> None:
                     details=DETAILS,
                     state=STATE,
                     start=started_at,
+                    large_image=LARGE_IMAGE or None,
+                    small_image=SMALL_IMAGE or None,
                     buttons=[{"label": BUTTON_LABEL, "url": BUTTON_URL}]
                     if BUTTON_URL else [],
                 )
